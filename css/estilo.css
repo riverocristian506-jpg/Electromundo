@@ -1,0 +1,182 @@
+body {
+    font-family:  Arial,sans-serif;
+    background-color: #C0C5E9; /* ¡NUEVO COLOR DE FONDO! */
+    color: #07070c; /* Blanco azulado, combina bien con el fondo oscuro y es legible */
+    margin: 0;
+}
+
+header {
+    background-color: #3C427B; /* Un azul más oscuro y profundo para el header */
+    color: #FFFFFF; /* Blanco puro para el texto, buen contraste */
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #C0C5E9; /* Un tono de azul más claro, que resalta sobre el header */
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+nav ul li a:hover {
+    color: #FFFFFF; /* Blanco al pasar el mouse para un efecto de resaltado */
+}
+
+main {
+    padding: 20px;
+    text-align: center;
+    background-color: #FFFFFF; /* El contenido principal tendrá un fondo blanco para máxima legibilidad */
+    color: #333; /* Texto oscuro para el contenido principal sobre fondo blanco */
+}
+
+h2 {
+    color: #3C427B; /* El mismo azul oscuro del header, para mantener la coherencia */
+    font-size: 2em;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    color: #444; /* Un gris oscuro para el texto del párrafo en main */
+}
+
+footer {
+    background-color: #3C427B; /* Mismo azul oscuro que el header */
+    color: #C0C5E9; /* Un azul claro que combine */
+    text-align: center;
+    padding: 4px 0;
+    position: relative;
+    width: 100%;
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white; /* Fondo de tabla blanco */
+    color: #333; /* Texto de tabla oscuro */
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #565CAC; /* El color principal del body para los encabezados de tabla */
+    color: white; /* Texto blanco en los encabezados */
+}
+
+tbody tr:hover {
+    background-color: #EFEFFF; /* Un gris muy claro con un toque azulado al pasar el mouse */
+}
+
+.productos-img {
+    max-width: 120px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Estilos para la sección de contacto */
+#contacto {
+    background-color: #FFFFFF; /* Asegura fondo blanco si la sección de contacto está en main */
+    color: #333;
+}
+
+#contacto p {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+#contacto ul {
+    list-style: none;
+    padding: 0;
+    max-width: 400px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+#contacto ul li {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+    color: #3C427B; /* Un azul oscuro para los puntos de contacto */
+}
+
+#contacto ul li strong {
+    color: #2C2C2C; /* Color para destacar el texto importante */
+}
+form {
+    max-width: 400px;
+    margin:0 auto;
+    font-family:Arial,sans-serif ;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,select,textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+   border: 1px solid #000000;
+   border-radius: 4px;
+}
+
+input[type="submit"] {
+    background-color: rgb(89, 240, 232);
+    color: #000000;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+input[type="submit"] :hover
+{
+   background-color: rgb(2, 27, 19);
+}
+
+.Contenedor {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+ .Columna{
+    flex: 1;
+ }
+ iframe{
+    width: 100%;
+    height: 300px;
+    border: 0;
+ }
+ .imagen-principal {
+    width: 350px;      /* tamaño mediano */
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
